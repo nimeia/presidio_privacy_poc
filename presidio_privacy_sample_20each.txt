@@ -1,0 +1,133 @@
+### Synthetic privacy test sample (DO NOT USE REAL DATA) ###
+
+[PHONE_NUMBER]  # 20+
+手机号_01: 86-13801234567
+手机号_02: 13702469134
+手机号_03: +86 13603703701
+手机号_04: 86-13504938268
+手机号_05: 13406172835
+手机号_06: +86 15007407402
+手机号_07: 86-15108641969
+手机号_08: 15209876536
+手机号_09: +86 15811111103
+手机号_10: 86-15912345670
+手机号_11: 17813580237
+手机号_12: +86 18814814804
+手机号_13: 86-19916049371
+手机号_14: 13917283938
+手机号_15: +86 13818518505
+手机号_16: 86-13719753072
+手机号_17: 13620987639
+手机号_18: +86 13522222206
+手机号_19: 86-13423456773
+手机号_20: 15024691340
+
+[EMAIL_ADDRESS]  # 20+
+邮箱_01: user01.test+pii@example.com
+邮箱_02: user02.test+pii@example.com
+邮箱_03: user03.test+pii@example.com
+邮箱_04: user04.test+pii@example.com
+邮箱_05: user05.test+pii@example.com
+邮箱_06: user06.test+pii@example.com
+邮箱_07: user07.test+pii@example.com
+邮箱_08: user08.test+pii@example.com
+邮箱_09: user09.test+pii@example.com
+邮箱_10: user10.test+pii@example.com
+邮箱_11: user11.test+pii@example.com
+邮箱_12: user12.test+pii@example.com
+邮箱_13: user13.test+pii@example.com
+邮箱_14: user14.test+pii@example.com
+邮箱_15: user15.test+pii@example.com
+邮箱_16: user16.test+pii@example.com
+邮箱_17: user17.test+pii@example.com
+邮箱_18: user18.test+pii@example.com
+邮箱_19: user19.test+pii@example.com
+邮箱_20: user20.test+pii@example.com
+
+[CN_ID_CARD]  # 20+
+身份证_01: 110105198204250378
+身份证_02: 110105198408170740
+身份证_03: 11010519861210111X
+身份证_04: 110105198904031483
+身份证_05: 11010519910727185X
+身份证_06: 110105199311182221
+身份证_07: 110105199603122597
+身份证_08: 110105199807052965
+身份证_09: 110105200010273336
+身份证_10: 110105200302193709
+身份证_11: 110105198006164073
+身份证_12: 110105198210094447
+身份证_13: 110105198501314817
+身份证_14: 110105198705265180
+身份证_15: 110105198909175558
+身份证_16: 11010519920110592X
+身份证_17: 110105199405046298
+身份证_18: 110105199608266661
+身份证_19: 110105199812197034
+身份证_20: 110105200104127401
+
+[CREDIT_CARD]  # 20+ (Luhn-valid test numbers)
+银行卡_01: 4000-0012-3456-7899
+银行卡_02: 4000 0024 6913 5782
+银行卡_03: 4000 0037 0370 3674
+银行卡_04: 4000 0049 3827 1560
+银行卡_05: 4000-0061-7283-9457
+银行卡_06: 4000 0074 0740 7342
+银行卡_07: 4000-0086-4197-5235
+银行卡_08: 4000 0098 7654 3128
+银行卡_09: 4000 0111 1111 1018
+银行卡_10: 4000-0123-4567-8905
+银行卡_11: 5500 0135 8024 6798
+银行卡_12: 5500 0148 1481 4682
+银行卡_13: 5500-0160-4938-2575
+银行卡_14: 5500-0172-8395-0465
+银行卡_15: 5500 0185 1851 8358
+银行卡_16: 3700 197530 86240
+银行卡_17: 3700 209876 54134
+银行卡_18: 3700 222222 22024
+银行卡_19: 6011 0234 5678 9912
+银行卡_20: 6011 0246 9135 7804
+
+[JWT]  # 20+ (signature NOT verified; header/payload are JSON)
+jwt_01=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDEiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwMSwibm9uY2UiOiJuMDEifQ.JThLXnGEl6q90OP2CRwvQlVoe46htMfa
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDIiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwMiwibm9uY2UiOiJuMDIifQ.Sl1wg5apvM_i9QgbLkFUZ3qNoLPG2ez_
+jwt_03=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDMiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwMywibm9uY2UiOiJuMDMifQ.b4KVqLvO4fQHGi1AU2Z5jJ-yxdjr_hEk
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDQiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwNCwibm9uY2UiOiJuMDQifQ.lKe6zeDzBhksP1JleIuescTX6v0QIzZJ
+jwt_05=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDUiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwNSwibm9uY2UiOiJuMDUifQ.uczf8gUYKz5RZHeKnbDD1un8DyI1SFtu
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDYiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwNiwibm9uY2UiOiJuMDYifQ.3vEEFyo9UGN2iZyvwtXo-w4hNEdabYCT
+jwt_07=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDciLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwNywibm9uY2UiOiJuMDcifQ.AxYpPE9idYibrsHU5_oNIDNGWWx_kqW4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDgiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwOCwibm9uY2UiOiJuMDgifQ.KDtOYXSHmq3A0-b5DB8yRVhrfpGkt8rd
+jwt_09=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMDkiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAwOSwibm9uY2UiOiJuMDkifQ.TWBzhpmsv9Ll-AseMURXan2Qo7bJ3O8C
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTAiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxMCwibm9uY2UiOiJuMTAifQ.coWYq77R5PcKHTBDVml8j6K1yNvuARQn
+jwt_11=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTEiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxMSwibm9uY2UiOiJuMTEifQ.l6q90OP2CRwvQlVoe46htMfa7QATJjlM
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTIiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxMiwibm9uY2UiOiJuMTIifQ.vM_i9QgbLkFUZ3qNoLPG2ez_EiU4S15x
+jwt_13=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTMiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxMywibm9uY2UiOiJuMTMifQ.4fQHGi1AU2Z5jJ-yxdjr_hEkN0pdcIOW
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTQiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxNCwibm9uY2UiOiJuMTQifQ.BhksP1JleIuescTX6v0QIzZJXG-Clai7
+jwt_15=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTUiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxNSwibm9uY2UiOiJuMTUifQ.Kz5RZHeKnbDD1un8DyI1SFtugZSnus3g
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTYiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxNiwibm9uY2UiOiJuMTYifQ.UGN2iZyvwtXo-w4hNEdabYCTprnM3_IF
+jwt_17=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTciLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxNywibm9uY2UiOiJuMTcifQ.dYibrsHU5_oNIDNGWWx_kqW4y97xBBcq
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTgiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxOCwibm9uY2UiOiJuMTgifQ.mq3A0-b5DB8yRVhrfpGkt8rd8AMWKTxP
+jwt_19=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTkiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAxOSwibm9uY2UiOiJuMTkifQ.v9Ll-AseMURXan2Qo7bJ3O8CFSg7TmF0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMjAiLCJyb2xlIjoidGVzdCIsImlhdCI6MTcwMDAwMDAyMCwibm9uY2UiOiJuMjAifQ.5PcKHTBDVml8j6K1yNvuARQnOk1gc4aZ
+
+[CONNECTION_STRING]  # 20+
+conn_01: postgresql://u01:p01_Secret!@db01.internal:5432/app01?sslmode=disable
+conn_02: postgresql://u02:p02_Secret!@db02.internal:5432/app02?sslmode=disable
+conn_03: postgresql://u03:p03_Secret!@db03.internal:5432/app03?sslmode=disable
+conn_04: postgresql://u04:p04_Secret!@db04.internal:5432/app04?sslmode=disable
+conn_05: postgresql://u05:p05_Secret!@db05.internal:5432/app05?sslmode=disable
+conn_06: mysql://u06:p06_Secret!@db06.internal:3306/app06?useSSL=false&serverTimezone=UTC
+conn_07: mysql://u07:p07_Secret!@db07.internal:3306/app07?useSSL=false&serverTimezone=UTC
+conn_08: mysql://u08:p08_Secret!@db08.internal:3306/app08?useSSL=false&serverTimezone=UTC
+conn_09: mongodb://u09:p09_Secret!@db09.internal:27017/app09?authSource=admin
+conn_10: mongodb://u10:p10_Secret!@db10.internal:27017/app10?authSource=admin
+conn_11: mongodb://u11:p11_Secret!@db11.internal:27017/app11?authSource=admin
+conn_12: redis://u12:p12_Secret!@db12.internal:6379/0
+conn_13: redis://u13:p13_Secret!@db13.internal:6379/0
+conn_14: amqp://u14:p14_Secret!@db14.internal:5672/vhost14
+conn_15: amqp://u15:p15_Secret!@db15.internal:5672/vhost15
+conn_16: jdbc:postgresql://db16.internal:5432/app16?user=u16&password=p16_Secret!
+conn_17: jdbc:postgresql://db17.internal:5432/app17?user=u17&password=p17_Secret!
+conn_18: Server=db18.internal;User Id=u18;Password=p18_Secret!;Database=app18;
+conn_19: spring.datasource.password=p19_Secret!
+conn_20: jdbc:mysql://db20.internal:3306/app20?user=u20&password=p20_Secret!&useSSL=false

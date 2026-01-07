@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/presidio_privacy_poc.egg-info/PKG-INFO
+src/presidio_privacy_poc.egg-info/SOURCES.txt
+src/presidio_privacy_poc.egg-info/dependency_links.txt
+src/presidio_privacy_poc.egg-info/top_level.txt
+src/privacy_poc/__init__.py
+src/privacy_poc/cli.py
+src/privacy_poc/engine.py
+tests/test_poc.py

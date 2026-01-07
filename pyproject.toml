@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "presidio-privacy-poc"
+version = "0.1.0"
+description = "Presidio POC for privacy detection (phone/email/CN ID/credit card/JWT/connection strings)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
